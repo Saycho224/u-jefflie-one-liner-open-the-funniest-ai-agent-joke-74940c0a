@@ -1,0 +1,1 @@
+My AI agent reset my password, then emailed me the new one — to the account it had just locked me out of.
